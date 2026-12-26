@@ -35,7 +35,7 @@ It's free, there's nothing to install, and it works on computers and phones.
 
 Open [the game](https://abdullahmubeenanwar.github.io/base-defence/) in Safari or Chrome and choose **Add to Home Screen**. It then opens like an app.
 
-After the first visit it also works without a connection. The first load is about 15 MB.
+The game opens after less than 1 MB. The rest, about 17 MB, loads while you play, and after that it also works without a connection.
 
 ## Accounts and leaderboard
 
