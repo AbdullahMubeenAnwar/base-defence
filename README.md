@@ -1,6 +1,6 @@
 # Base Defence
 
-A free medieval tower defence game for the browser. Merge heroes, build walls and spikes, and defend your keep against 100 waves of undead and 20 bosses.
+A free medieval tower defence and wave survival game for the browser. Merge heroes, build walls and spikes, and defend your keep against 100 waves of zombies and other undead, and 20 bosses.
 
 ### [▶ Play now](https://basedefence.online/)
 
