@@ -9,6 +9,8 @@
 <meta name="description" content="Every kind of undead in Base Defence, the wave where it first appears, what it does and how to beat it.">
 <link rel="canonical" href="https://basedefence.online/undead.html">
 <link rel="stylesheet" href="site/style.css">
+<meta name="google-adsense-account" content="ca-pub-6980709110078454">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6980709110078454" crossorigin="anonymous"></script>
 </head>
 <body class="page">
 <header><a class="name" href="./">Base Defence</a><nav aria-label="Main">
@@ -62,5 +64,15 @@
 <p>It poisons a troop, which keeps losing health.</p>
 <p><b>How to beat it:</b> Walls keep it away. Merging cures a poisoned troop.</p></div></section>
 </main>
+<footer><button id="consent" hidden>Privacy and cookie settings</button>
+<script>
+window.googlefc = window.googlefc || {};
+googlefc.callbackQueue = googlefc.callbackQueue || [];
+googlefc.callbackQueue.push({ CONSENT_API_READY() {
+  const button = document.getElementById('consent');
+  button.onclick = () => googlefc.showRevocationMessage();
+  button.hidden = false;
+} });
+</script></footer>
 </body>
 </html>

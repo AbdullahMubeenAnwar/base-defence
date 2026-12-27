@@ -9,6 +9,8 @@
 <meta name="description" content="What Base Defence stores about you, why, who else is involved and how to have it deleted.">
 <link rel="canonical" href="https://basedefence.online/privacy.html">
 <link rel="stylesheet" href="site/style.css">
+<meta name="google-adsense-account" content="ca-pub-6980709110078454">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6980709110078454" crossorigin="anonymous"></script>
 </head>
 <body class="page">
 <header><a class="name" href="./">Base Defence</a><nav aria-label="Main">
@@ -39,16 +41,33 @@
 <h2>Security</h2>
 <p>When an account is created or a wrong password is entered, we store a hashed form of the IP address for a short time to prevent abuse. It is deleted at the first sign-up or sign-in attempt after one day.</p>
 <h2>Advertising and cookies</h2>
-<p>This site shows no ads and sets no cookies.</p>
+<p>This site shows ads from Google AdSense.</p>
+<ul>
+<li>Third parties, including Google, use cookies to show ads based on your earlier visits to this website or to other websites.</li>
+<li>Google's advertising cookies let Google and its partners show you ads based on your visits to this site and other sites on the internet.</li>
+<li>Google and its partners may also use your IP address and other identifiers to select and measure ads and to prevent fraud.</li>
+</ul>
+<p>You can turn off personalised ads in <a href="https://adssettings.google.com">Google's Ads Settings</a>, and for many other companies at <a href="https://www.aboutads.info">www.aboutads.info</a>. See also <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a> and <a href="https://support.google.com/admanager/answer/9012903">Google's list of ad partners</a>.</p>
+<p>In the European Economic Area, the United Kingdom and Switzerland, you are asked for your consent first. You can change your choice at any time under "Privacy and cookie settings" at the bottom of the pages that show ads.</p>
 <h2>Storage period</h2>
 <p>Account data is kept until you ask us to delete it. Unused sign-ins expire after 180 days.</p>
 <h2>Your rights</h2>
 <p>You can ask for a copy of your data, or for its correction or deletion. Depending on where you live, you may also have the right to object to or restrict its use, to receive it in a portable form, and to complain to a data protection authority.</p>
-<p>We process account data to provide the service you requested, and hashed IP addresses based on our legitimate interest in security.</p>
+<p>We process account data to provide the service you requested, and hashed IP addresses based on our legitimate interest in security. Data for ads is processed with your consent where the law requires it.</p>
 <h2>Children</h2>
 <p>Base Defence is intended for players aged 13 and over. We do not knowingly collect data from children under 13. If you believe a child has provided data, write to us and we will delete it.</p>
 <h2>Changes</h2>
 <p>Changes to this policy are published on this page.</p>
 </main>
+<footer><button id="consent" hidden>Privacy and cookie settings</button>
+<script>
+window.googlefc = window.googlefc || {};
+googlefc.callbackQueue = googlefc.callbackQueue || [];
+googlefc.callbackQueue.push({ CONSENT_API_READY() {
+  const button = document.getElementById('consent');
+  button.onclick = () => googlefc.showRevocationMessage();
+  button.hidden = false;
+} });
+</script></footer>
 </body>
 </html>
