@@ -2,9 +2,9 @@
 
 A free medieval tower defence game for the browser. Merge heroes, build walls and spikes, and defend your keep against 100 waves of undead and 20 bosses.
 
-### [▶ Play now](https://abdullahmubeenanwar.github.io/base-defence/)
+### [▶ Play now](https://basedefence.online/)
 
-[![The castle at dusk, with the Start Wave button and three castle upgrades](screenshots/castle.jpg)](https://abdullahmubeenanwar.github.io/base-defence/)
+[![The castle at dusk, with the Start Wave button and three castle upgrades](screenshots/castle.jpg)](https://basedefence.online/)
 
 ## How to play
 
@@ -23,12 +23,12 @@ A free medieval tower defence game for the browser. Merge heroes, build walls an
 
 <img src="screenshots/phone.jpg" alt="A battle on an upright phone" width="280" align="right">
 
-Open [the game](https://abdullahmubeenanwar.github.io/base-defence/) in Safari or Chrome and choose **Add to Home Screen**.
+Open [the game](https://basedefence.online/) in Safari or Chrome and choose **Add to Home Screen**.
 
 ## Accounts and leaderboard
 
 An account is optional. It carries your progress between devices and adds you to the leaderboard.
 
-[Privacy policy](https://abdullahmubeenanwar.github.io/base-defence/privacy.html)
+[Privacy policy](https://basedefence.online/privacy.html)
 
 <br clear="right">
